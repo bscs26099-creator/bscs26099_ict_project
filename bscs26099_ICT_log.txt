@@ -1,0 +1,42 @@
+Task 1:
+In this task, I created a new GitHub repository.
+
+Task 2:
+In this task, I created a text file in Notepad.
+
+Task 3:
+In this task, I couldn't sign in to my Groq account, so I used an API key from my friend's Groq account and pasted it into the text file.
+
+Task 4:
+In this task, I created my Pinecone account, created an API key from it, and pasted it into the text file.
+
+Task 5:
+In this task, I created my Cloudflare account, opened the Text embedding model, created a Cloudflare API key, and pasted it into the text file.
+
+Task 6:
+In this task, I opened Colab and uploaded the provided notebook. Then, in this notebook, I entered the API keys I pasted into the text file created in Notepad and also entered the provided index names.
+
+Task 7:
+In this task, I uploaded the provided PDF in section 2 after running the above section 
+and noted the number of chunks created.
+
+Task 8:
+In this task, I wrote the system prompt for the chatbot to tell it how to give answers and responses to the questions asked.
+
+Task 9:
+In this task, I created 3 indexes, ran each index, and noted the chunks created by them.
+
+Task 10:
+In this task, when I ran the chunks again, there were many errors. First, the limit of the API key of Cloudflare was reached. Then, when it ran, a new error came: the chatbot gave an error again and again whenever I asked any question, and it took me many hours to solve it. then at last when it ran a new error and i couldn't solve it so i again made a new notebook in collab and then started the work from start then again an error cam that was again the limit of API was reached then at last i succeeded in running all code.
+
+Task 11:
+In this task, I replaced all my real API's from the code and downloaded an .ipynb file of it.
+
+Task 12:
+In Task 12, I have to create a log file in which I have to tell what I did in this lab and how I did it, which I am writing.
+
+Task 13:
+In this task, I have to upload all three of these files to GitHub. 
+
+
+

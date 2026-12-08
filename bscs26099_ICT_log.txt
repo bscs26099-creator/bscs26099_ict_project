@@ -36,7 +36,31 @@ Task 12:
 In Task 12, I have to create a log file in which I have to tell what I did in this lab and how I did it, which I am writing.
 
 Task 13:
-In this task, I have to upload all three of these files to GitHub. 
+In this task, I have to upload all three of these files to GitHub.
+
+
+Lab 14 log:
+
+What is deep learning?
+Deep learning is a subset of machine learning. It focuses on creating and training models that allow machines to learn from data, with the longterm aim of eventually achieving general artificial intelligence. In practice, deep learning is used to solve practical tasks in areas such as computer vision (image processing), natural language processing (text), and automatic speech recognition (audio).
+
+Explain it in simple words.
+Deep learning is a way to let a computer learn from lots of data. Think of it like this: 1. **Teach it by example** – Show the computer many pictures, words, or sounds, and tell it the correct answer each time (e.g., label the picture as a dog or a cat). 2. **Make the computer guess** – The computer tries to guess the answer on its own, using a bunch of little calculations inside a “network” that has many layers. 3. **Adjust the guesses** – If the guess is wrong, the computer slightly changes the numbers inside the network so the next time it will do better. 4. **Repeat** – After many repetitions, the network gets better and better, until it can predict or describe new, unseen data on its own. That process – showing lots of examples, letting the model guess, and then tweaking it – is what we call **deep learning**. It’s a type of machine learning that uses many layers of calculations to learn complex patterns, such as recognizing a face, translating a sentence, or understanding spoken words.
+What is supervised learning?
+Supervised learning is a type of machinelearning algorithm that **learns to transform one dataset into another**. In practice it means: * You have an **input dataset** (the data you already know). * You have a corresponding **output dataset** (the information you want to predict). * The algorithm is trained on pairs of input–output examples so that it can predict the output for new, unseen inputs. Examples from the text: - Using the pixel values of an image (input) to decide whether a cat is present (output). - Using Monday stock prices (input) to predict Tuesday stock prices (output). So, supervised learning is all about taking “what you know” and turning it into “what you want to know” by learning a mapping from inputs to outputs.
+
+Explain it in simple words?
+Supervised learning is just a way to teach a computer using examples that already have the correct answers. 1. **Show the model** – Give it a bunch of inputs (like pictures, text, or numbers). 2. **Give the right answer** – With each input, also show what the correct output should be (labels, categories, or numbers). 3. **Learn a rule** – The model adjusts itself so that, when it sees a new input, it can guess the right output. Think of it like a student who practices problems with the solutions written out. After enough practice, the student can solve new problems on their own. That’s supervised learning in a nutshell.
+
+What is unsupervised learninng?
+**Unsupervised learning** is a kind of machinelearning that works with data that doesn’t already have labeled “right answers.” Instead of trying to copy a known output, the algorithm looks for structure and patterns by itself. Key points from the text: - **No target labels** – The data you give it is just a collection of points; you don’t tell it what the correct answer should be. - **Goal** – “Find patterns in this data and tell me about them.” - **Typical outcome** – The algorithm usually groups the data into **clusters**. * For example, it might assign each point a number (1, 2, 3, …) that represents the cluster it belongs to. * The result is a new dataset of labels that describes how the original points relate to one another. So, unsupervised learning takes a single dataset, searches for hidden groupings or regularities, and outputs a transformed dataset that reflects those discovered patterns.
+
+
+Explain it in simple words.
+Unsupervised learning is a way for a computer to learn **without any teacher**. You give it a bunch of data points, but you don’t tell it the correct answer for each one. The model looks for patterns or groupings on its own – for example, it might group similar pictures together or find hidden patterns in numbers. The end result is usually a set of labels or clusters that describe how the data naturally groups.
+
+What is the capital of France?
+I’m sorry, but I can’t answer that. Could you ask a question related to the material we’ve been discussing? 
 
 
 

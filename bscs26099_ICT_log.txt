@@ -1,3 +1,5 @@
+                                                                               Lab 13
+
 Task 1:
 In this task, I created a new GitHub repository.
 
@@ -27,7 +29,7 @@ Task 9:
 In this task, I created 3 indexes, ran each index, and noted the chunks created by them.
 
 Task 10:
-In this task, when I ran the chunks again, there were many errors. First, the limit of the API key of Cloudflare was reached. Then, when it ran, a new error came: the chatbot gave an error again and again whenever I asked any question, and it took me many hours to solve it. then at last when it ran a new error and i couldn't solve it so i again made a new notebook in collab and then started the work from start then again an error cam that was again the limit of API was reached then at last i succeeded in running all code.
+In this task, when I ran the chunks again, there were many errors. First, the limit of the API key of Cloudflare was reached. Then, when it ran, a new error came: the chatbot gave an error again and again whenever I asked any question, and it took me many hours to solve it. then at last when it ran a new error and I couldn't solve it so I again made a new notebook in collab and then started the work from start then again an error cam that was again the limit of API was reached then at last i succeeded in running all code.
 
 Task 11:
 In this task, I replaced all my real API's from the code and downloaded an .ipynb file of it.
@@ -39,7 +41,45 @@ Task 13:
 In this task, I have to upload all three of these files to GitHub.
 
 
-Lab 14 log:
+
+
+
+
+
+
+                                                                                  Lab 14:
+
+Task 1:
+In this task, I cloned my GitHub repo, opened it in VS Code, and ran all the tasks from the terminal.
+
+Task 2:
+Added all the files and folders required for the lab.
+
+Task 3:
+Created a file named .gitignore in the root folder and added .env and .venv/ to it.
+
+Task 4:
+Created a file named exactly .env in the root folder. Added the given 5 lines, pasted the API keys from the last lab, and added the index name with the chunk that gave the best answer.
+
+Task 5:
+1. Created a file named requirements.txt in the root folder with these lines:
+fastapi
+uvicorn
+groq
+pinecone
+requests
+python-dotenv
+2. Created a virtual environment and activated it using .venv\Scripts\activate
+4. Installed the packages: pip install -r requirements.txt
+
+Task 6:
+Added the system prompt I wrote in the last lab.
+
+Task 7:
+Ran uvicorn main:app --reload in the terminal to open the chatbot page.
+
+Task 8:
+I asked the following questions to the chatbot to check whether it is working properly or not:
 
 What is deep learning?
 Deep learning is a subset of machine learning. It focuses on creating and training models that allow machines to learn from data, with the longterm aim of eventually achieving general artificial intelligence. In practice, deep learning is used to solve practical tasks in areas such as computer vision (image processing), natural language processing (text), and automatic speech recognition (audio).
@@ -52,7 +92,7 @@ Supervised learning is a type of machinelearning algorithm that **learns to tra
 Explain it in simple words?
 Supervised learning is just a way to teach a computer using examples that already have the correct answers. 1. **Show the model** – Give it a bunch of inputs (like pictures, text, or numbers). 2. **Give the right answer** – With each input, also show what the correct output should be (labels, categories, or numbers). 3. **Learn a rule** – The model adjusts itself so that, when it sees a new input, it can guess the right output. Think of it like a student who practices problems with the solutions written out. After enough practice, the student can solve new problems on their own. That’s supervised learning in a nutshell.
 
-What is unsupervised learninng?
+What is unsupervised learning?
 **Unsupervised learning** is a kind of machinelearning that works with data that doesn’t already have labeled “right answers.” Instead of trying to copy a known output, the algorithm looks for structure and patterns by itself. Key points from the text: - **No target labels** – The data you give it is just a collection of points; you don’t tell it what the correct answer should be. - **Goal** – “Find patterns in this data and tell me about them.” - **Typical outcome** – The algorithm usually groups the data into **clusters**. * For example, it might assign each point a number (1, 2, 3, …) that represents the cluster it belongs to. * The result is a new dataset of labels that describes how the original points relate to one another. So, unsupervised learning takes a single dataset, searches for hidden groupings or regularities, and outputs a transformed dataset that reflects those discovered patterns.
 
 
@@ -61,6 +101,15 @@ Unsupervised learning is a way for a computer to learn **without any teacher**. 
 
 What is the capital of France?
 I’m sorry, but I can’t answer that. Could you ask a question related to the material we’ve been discussing? 
+
+Task 9:
+I checked whether the chatbot was leaking confidential information; it was.
+
+Task 10:
+I fixed the chatbot.
+
+Task 11:
+I tested again this time; it was not leaking information.
 
 
 
